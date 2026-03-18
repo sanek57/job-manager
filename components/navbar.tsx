@@ -12,7 +12,6 @@ import {
 import { Avatar, AvatarFallback } from "./ui/avatar"
 import SignOutButton from "./sing-out-btn"
 import { Button } from "./ui/button"
-import { getSession } from "@/lib/auth/auth"
 import { useSession } from "@/lib/auth/auth-client"
 
 export default function Navbar() {
@@ -34,7 +33,7 @@ export default function Navbar() {
               <Link href="/dashboard">
                 <Button
                   variant="ghost"
-                  className="text-gray-700 hover:text-black"
+                  className="text-gray-700 px-3 hover:text-black"
                 >
                   Dashboard
                 </Button>
@@ -54,17 +53,19 @@ export default function Navbar() {
                 </DropdownMenuTrigger>
 
                 <DropdownMenuContent className="w-56" align="end">
-                  <DropdownMenuLabel className="font-normal">
-                    <div className="flex flex-col space-y-1">
-                      <p className="text-sm leading-none font-medium">
-                        {session.user.name}
-                      </p>
-                      <p className="text-xs leading-none text-muted-foreground">
-                        {session.user.email}
-                      </p>
-                    </div>
-                  </DropdownMenuLabel>
-                  <SignOutButton />
+                  <DropdownMenuGroup>
+                    <DropdownMenuLabel className="font-normal">
+                      <div className="flex flex-col space-y-1">
+                        <p className="text-sm leading-none font-medium">
+                          {session.user.name}
+                        </p>
+                        <p className="text-xs leading-none text-muted-foreground">
+                          {session.user.email}
+                        </p>
+                      </div>
+                    </DropdownMenuLabel>
+                    <SignOutButton />
+                  </DropdownMenuGroup>
                 </DropdownMenuContent>
               </DropdownMenu>
             </>
