@@ -73,13 +73,13 @@ export default function Navbar() {
               <Link href="/sign-in">
                 <Button
                   variant="ghost"
-                  className="text-gray-700 hover:text-black"
+                  className="px-3 text-gray-700 hover:text-black"
                 >
                   Log In
                 </Button>
               </Link>
               <Link href="/sign-up">
-                <Button className="bg-primary hover:bg-primary/90">
+                <Button className="bg-primary px-3 text-background hover:bg-primary/90">
                   Start for free
                 </Button>
               </Link>

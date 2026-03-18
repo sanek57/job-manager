@@ -79,7 +79,7 @@ export default function SignIn() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required
-                className="border-gray-300 focus:border-primary focus:ring-primary"
+                className="border-gray-300 px-3 focus:border-primary focus:ring-primary"
               />
             </div>
             <div className="space-y-2">
@@ -93,14 +93,14 @@ export default function SignIn() {
                 onChange={(e) => setPassword(e.target.value)}
                 required
                 minLength={8}
-                className="border-gray-300 focus:border-primary focus:ring-primary"
+                className="border-gray-300 px-3 focus:border-primary focus:ring-primary"
               />
             </div>
           </CardContent>
           <CardFooter className="flex flex-col space-y-4 bg-white">
             <Button
               type="submit"
-              className="w-full bg-primary hover:bg-primary/90"
+              className="w-full bg-primary text-background hover:bg-primary/90"
               disabled={loading}
             >
               {loading ? "Signing in..." : "Sign In"}
